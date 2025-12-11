@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="../public/favicon.jpg">
+    <title>Otter Swim - Snake Game</title>
+    <link rel="stylesheet" href="otterGame.css">
+</head>
+<body>
+    <h1>🦦 Otter Swim Adventure 🐟</h1>
+
+    <div class="game-info">
+        <div>Score: <span id="score">0</span></div>
+        <div>High Score: <span id="highScore">0</span></div>
+    </div>
+
+    <div class="game-container">
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div id="gameOver">
+            <h2>Game Over!</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <button id="restartBtn">Play Again</button>
+        </div>
+    </div>
+
+    <div class="controls">
+        <p><strong>Controls:</strong> Use Arrow Keys or WASD to swim</p>
+        <p>Collect fish (🐟) to grow longer!</p>
+        <p>Avoid hitting yourself or the edges!</p>
+        <p><a href="app.html" style="color: #22d3ee; text-decoration: none; font-weight: bold;">← Back to Home</a></p>
+    </div>
+
+    <script src="otterGame.js"></script>
+</body>
+</html>
